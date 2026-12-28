@@ -1,0 +1,22 @@
+:root {
+  --vp-c-brand-1: #6b5600;
+  --vp-c-brand-2: #524200;
+  --vp-c-brand-3: #6b5600;
+  --vp-c-brand-soft: #fff3b8;
+  --kp-heading: "Space Grotesk Variable", var(--vp-font-family-base);
+}
+
+.dark {
+  --vp-c-brand-1: #ffe04a;
+  --vp-c-brand-2: #ffeb8a;
+  --vp-c-brand-3: #8a7000;
+  --vp-c-brand-soft: rgb(255 224 74 / 0.16);
+  --vp-c-bg: #0f0f0f;
+  --vp-c-bg-alt: #1a1a19;
+}
+
+.vp-doc h1,
+.vp-doc h2,
+.vp-doc h3 {
+  font-family: var(--kp-heading);
+}
